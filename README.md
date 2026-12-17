@@ -51,10 +51,10 @@ Proyecto Full Stack desarrollado como parte de mi portfolio con el objetivo de d
 
 El proyecto está dividido en dos aplicaciones independientes (frontend y backend) comunicadas mediante una API REST e implementa autenticación mediante JWT, control de acceso por roles y una arquitectura desacoplada.
 
-✔ Frontend desarrollado con Angular y Tailwind CSS, enfocado a una experiencia de compra visual y responsive.  
-✔ Backend desarrollado con Spring Boot y arquitectura hexagonal.  
-✔ Autenticación y autorización mediante Spring Security y JWT.
-✔ Base de datos relacional con PostgreSQL.
+- Frontend desarrollado con Angular y Tailwind CSS, enfocado a una experiencia de compra visual y responsive.  
+- Backend desarrollado con Spring Boot y arquitectura hexagonal.  
+- Autenticación y autorización mediante Spring Security y JWT.
+- Base de datos relacional con PostgreSQL.
 
 🔗 Repositorio/documentación del proyecto: https://github.com/manuela217/handmade-shop  
 #
@@ -63,9 +63,9 @@ El proyecto está dividido en dos aplicaciones independientes (frontend y backen
 
 Versión moderna del portfolio utilizando React 19, Vite y Tailwind.  
 
-✔ Hooks  
-✔ Componentes reutilizables  
-✔ UI moderna y responsive  
+- Hooks  
+- Componentes reutilizables  
+- UI moderna y responsive  
 
 🔗 Demo: https://portfolio-manuela-mendoza-barba.netlify.app/  
 #
@@ -74,9 +74,9 @@ Versión moderna del portfolio utilizando React 19, Vite y Tailwind.
 
 Portfolio responsive desarrollado desde cero sin frameworks.  
 
-✔ Maquetación  
-✔ Diseño responsive  
-✔ Accesibilidad  
+- Maquetación  
+- Diseño responsive  
+- Accesibilidad  
 
 🔗 Demo: https://portfolio-manuela-mendoza.netlify.app  
 #
@@ -85,12 +85,12 @@ Portfolio responsive desarrollado desde cero sin frameworks.
 
 Aplicación full stack para gestión de tareas.  
 
-✔ Validaciones avanzadas con Reactive Forms  
-✔ Buscador dinámico  
-✔ Sistema global de notificaciones (toasts)  
-✔ Extensión de API REST en Symfony (endpoints nuevos, ordenación, createdAt)  
-✔ Migraciones en PostgreSQL y pruebas con Postman  
-✔ Entorno montado en Docker
+- Validaciones avanzadas con Reactive Forms  
+- Buscador dinámico  
+- Sistema global de notificaciones (toasts)  
+- Extensión de API REST en Symfony (endpoints nuevos, ordenación, createdAt)  
+- Migraciones en PostgreSQL y pruebas con Postman  
+- Entorno montado en Docker
 
 ---
 
