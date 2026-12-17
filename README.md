@@ -35,12 +35,12 @@ La idea nace de una necesidad real: sustituir las agendas de papel y las anotaci
 
 Objetivos del proyecto:
 
-✔ Gestión de clientes y catálogo de productos.
-✔ Registro y seguimiento de pedidos personalizados y ordinarios.
-✔ Agenda visual con calendario y listado de recogidas.
-✔ Control de importes, anticipos y pagos pendientes.
-✔ Gestión de usuarios y permisos mediante roles.
-✔ Fichas de pedidos imprimibles.
+- Gestión de clientes y catálogo de productos.
+- Registro y seguimiento de pedidos personalizados y ordinarios.
+- Agenda visual con calendario y listado de recogidas.
+- Control de importes, anticipos y pagos pendientes.
+- Gestión de usuarios y permisos mediante roles.
+- Fichas de pedidos imprimibles.
 
 Backend desarrollado con Spring Boot y una arquitectura hexagonal sencilla y Frontend en Angular. Proyecto en fase inicial de desarrollo.
 #
