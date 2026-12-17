@@ -1,11 +1,13 @@
 ## ¡Hola! Soy Manuela Mendoza Barba
-### Desarrolladora Web Junior Full Stack
+### Desarrolladora Full Stack Junior
 
-Con formación en **Desarrollo de Aplicaciones Web (DAW)** y una clara orientación al desarrollo **Full Stack**.
+Con formación en **Desarrollo de Aplicaciones Web (DAW)** y orientación al desarrollo **Full Stack**.
 
-Me gusta construir aplicaciones completas, desde el diseño de interfaces modernas y responsivas hasta el desarrollo de APIs REST seguras y la integración con bases de datos. Actualmente trabajo principalmente con **Angular**, **Spring Boot** y **PostgreSQL**, aplicando buenas prácticas de arquitectura, control de versiones y desarrollo de software.
+Me gusta construir aplicaciones completas, desde el diseño de interfaces modernas y responsives hasta el desarrollo de APIs REST seguras y la integración con bases de datos.
 
-Actualmente continúo ampliando mis conocimientos mediante proyectos personales y formación continua.
+Trabajo principalmente con **Angular**, **Java**, **Spring Boot** y **PostgreSQL**, mientras continúo ampliando mis conocimientos en arquitectura de software, seguridad, testing y buenas prácticas de desarrollo.
+
+Me interesa especialmente desarrollar soluciones que respondan a necesidades reales, combinando funcionalidad, organización y una buena experiencia de usuario.
 
 ---
 
@@ -15,13 +17,33 @@ Actualmente continúo ampliando mis conocimientos mediante proyectos personales 
 - **Backend:** Java | Spring Boot | Spring Security | JWT | PHP | Symfony
 - **Bases de datos:** PostgreSQL | MySQL | DBeaver  
 - **Entornos / IDE:** Docker | Docker Compose | Vite | Node.js | VS Code | Eclipse | IntelliJ IDEA
-- **APIs / Testing:** Postman
+- **APIs / Testing:** REST API | Postman
 - **Control de versiones:** Git | GitHub  
 - **Diseño:** Figma | Adobe Photoshop | Adobe Illustrator  
 
 ---
 
 # 📂 Proyectos destacados  
+
+###🔹 **MySweetPlanner – Bakery & Café Planner (en desarrollo)**
+
+Java 21 · Spring Boot · PostgreSQL · Docker · Angular
+
+Proyecto Full Stack de una aplicación de gestión interna diseñada para organizar los pedidos de pastelerías y cafeterías mediante una agenda digital.
+
+La idea nace de una necesidad real: sustituir las agendas de papel y las anotaciones dispersas por una herramienta que permita centralizar pedidos, clientes, fechas de recogida y seguimiento de preparaciones.
+
+Objetivos del proyecto:
+
+✔ Gestión de clientes y catálogo de productos.
+✔ Registro y seguimiento de pedidos personalizados y ordinarios.
+✔ Agenda visual con calendario y listado de recogidas.
+✔ Control de importes, anticipos y pagos pendientes.
+✔ Gestión de usuarios y permisos mediante roles.
+✔ Fichas de pedidos imprimibles.
+
+Backend desarrollado con Spring Boot y una arquitectura hexagonal sencilla y Frontend en Angular. Proyecto en fase inicial de desarrollo.
+#
 
 ### 🔹 **Plataforma E-commerce Handmade – Angular + Spring Boot (en desarrollo)**
 
@@ -73,9 +95,10 @@ Aplicación full stack para gestión de tareas.
 ---
 
 ## 🌱 Actualmente  
-- Profundizando en Angular y Spring Boot.
-- Ampliando conocimientos de Java y buenas prácticas de arquitectura.
-- Desarrollando proyectos personales full stack.  
+- Profundizando en Angular y Java con Spring Boot.
+- Desarrollando proyectos personales full stack.
+- Ampliando conocimientos en arquitectura hexagonal, Spring Security y JWT.
+- Mejorando mis habilidades de testing y desarrollo de APIs REST. 
 - Buscando una oportunidad como desarrolladora Full Stack Junior.
 
 ---
