@@ -25,7 +25,7 @@ Me interesa especialmente desarrollar soluciones que respondan a necesidades rea
 
 # 📂 Proyectos destacados  
 
-###🔹 **MySweetPlanner – Bakery & Café Planner (en desarrollo)**
+🔹 **MySweetPlanner – Bakery & Café Planner (en desarrollo)**
 
 Java 21 · Spring Boot · PostgreSQL · Docker · Angular
 
