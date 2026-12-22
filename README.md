@@ -104,5 +104,6 @@ Aplicación full stack para gestión de tareas.
 ---
 
 ## 📫 Contacto 
-- 💼 **LinkedIn:** https://www.linkedin.com/in/manuela-mendoza-barba/  
+- 💼 **LinkedIn:** https://www.linkedin.com/in/manuela-mendoza-barba/
 - ✉️ **Email:**  manuela.mendoza.dev@gmail.com
+- 📂 **Portfolio:** https://portfolio-manuela-mendoza-barba.netlify.app/
